@@ -1,0 +1,19 @@
+name: multimodal-rag
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - langchain
+      - langchain-openai
+      - langchain-community
+      - unstructured
+      - chromadb
+      - fastapi
+      - uvicorn
+      - pytesseract
+      - pillow
+      - pdf2image
+      - python-dotenv
+      - google-generativeai
